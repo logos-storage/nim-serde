@@ -2,7 +2,15 @@
 
 ## [Unreleased](https://github.com/logos-storage/nim-serde/tree/HEAD)
 
-[Full Changelog](https://github.com/logos-storage/nim-serde/compare/v.1.2.2...HEAD)
+[Full Changelog](https://github.com/logos-storage/nim-serde/compare/v1.2.3...HEAD)
+
+**Merged pull requests:**
+
+- chore: allow questionable 0.11 and set the package version to 1.2.4 [\#38](https://github.com/logos-storage/nim-serde/pull/38) ([2-towns](https://github.com/2-towns))
+
+## [v1.2.3](https://github.com/logos-storage/nim-serde/tree/v1.2.3) (2026-04-20)
+
+[Full Changelog](https://github.com/logos-storage/nim-serde/compare/v.1.2.2...v1.2.3)
 
 **Merged pull requests:**
 
